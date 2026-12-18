@@ -1,16 +1,16 @@
 {
   "season": "2027-S1",
   "season_start": "2026-09-26",
-  "updated_at": "2026-12-17T22:31:32+09:00",
+  "updated_at": "2026-12-18T07:31:35+09:00",
   "event_count": 853,
-  "placement_count": 11563,
+  "placement_count": 11595,
   "events": [
     {
       "event_id": "1170663",
       "date": "2026-12-17",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170663/result",
-      "placement_count": 13,
+      "placement_count": 14,
       "placements": [
         {
           "rank": 1,
@@ -154,21 +154,32 @@
           "deck_code": "YJxGxG-1EOchS-x8xx8a",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/YJxGxG-1EOchS-x8xx8a",
           "raw_text": "9 位 15pt\nチェシャ。\nプレイヤーID：0037523325\n京都府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ゆっきー",
+          "player_id": "0003161539",
+          "prefecture": "奈良県",
+          "player_url": null,
+          "deck_code": "wVkk5F-kVwrr2-kk1Fvb",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/wVkk5F-kVwrr2-kk1Fvb",
+          "raw_text": "9 位 15pt\nゆっきー\nプレイヤーID：0003161539\n奈良県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-17T17:30:23+09:00",
-      "collected_at": "2026-12-17T22:30:23+09:00",
+      "collected_at": "2026-12-18T07:30:26+09:00",
       "venue_name": "BOOKOFF奈良法華寺店",
       "venue_prefecture": "奈良県",
-      "top16_captured_rows": 5
+      "top16_captured_rows": 6
     },
     {
       "event_id": "1170452",
       "date": "2026-12-17",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170452/result",
-      "placement_count": 15,
+      "placement_count": 16,
       "placements": [
         {
           "rank": 1,
@@ -334,14 +345,25 @@
           "deck_code": "nNnL9L-SwnC66-9g6nnL",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nNnL9L-SwnC66-9g6nnL",
           "raw_text": "9 位 15pt\nラクレット\nプレイヤーID：0073324784\n埼玉県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "なっつん",
+          "player_id": "0083769014",
+          "prefecture": "東京都",
+          "player_url": "https://players.pokemon-card.com/users/0083769014",
+          "deck_code": "x88xxD-qBa7EW-cGKJcG",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/x88xxD-qBa7EW-cGKJcG",
+          "raw_text": "9 位 15pt\nなっつん\nプレイヤーID：0083769014\n東京都 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-17T19:30:23+09:00",
-      "collected_at": "2026-12-17T22:30:22+09:00",
+      "collected_at": "2026-12-18T07:30:25+09:00",
       "venue_name": "Card Secret",
       "venue_prefecture": "東京都",
-      "top16_captured_rows": 7
+      "top16_captured_rows": 8
     },
     {
       "event_id": "1170451",
@@ -507,7 +529,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-17T19:30:22+09:00",
-      "collected_at": "2026-12-17T22:30:21+09:00",
+      "collected_at": "2026-12-18T07:30:24+09:00",
       "venue_name": "ドラゴンスター日本橋3号店",
       "venue_prefecture": "大阪府",
       "top16_captured_rows": 6
@@ -517,7 +539,7 @@
       "date": "2026-12-16",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170662/result",
-      "placement_count": 14,
+      "placement_count": 16,
       "placements": [
         {
           "rank": 1,
@@ -672,21 +694,43 @@
           "deck_code": "kbvkvb-juuTMo-dfVVkv",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kbvkvb-juuTMo-dfVVkv",
           "raw_text": "9 位 15pt\nたけ@\nプレイヤーID：0065137002\n熊本県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "tokky",
+          "player_id": "0061644393",
+          "prefecture": "長崎県",
+          "player_url": "https://players.pokemon-card.com/users/0061644393",
+          "deck_code": "xD8JG8-dvzoow-x88YxK",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/xD8JG8-dvzoow-x88YxK",
+          "raw_text": "9 位 15pt\ntokky\nプレイヤーID：0061644393\n長崎県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ケ",
+          "player_id": "0010731541",
+          "prefecture": "佐賀県",
+          "player_url": null,
+          "deck_code": "nng9L9-GHDIcx-QL9nHN",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nng9L9-GHDIcx-QL9nHN",
+          "raw_text": "9 位 15pt\nケ\nプレイヤーID：0010731541\n佐賀県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T22:16:02+09:00",
-      "collected_at": "2026-12-17T22:30:25+09:00",
+      "collected_at": "2026-12-18T07:30:28+09:00",
       "venue_name": "ブックオフプラス佐賀南部バイパス店",
       "venue_prefecture": "佐賀県",
-      "top16_captured_rows": 6
+      "top16_captured_rows": 8
     },
     {
       "event_id": "1170193",
       "date": "2026-12-16",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170193/result",
-      "placement_count": 15,
+      "placement_count": 16,
       "placements": [
         {
           "rank": 1,
@@ -852,14 +896,25 @@
           "deck_code": "nQ9Q6L-0VD23B-LLnnng",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nQ9Q6L-0VD23B-LLnnng",
           "raw_text": "9 位 15pt\nむぎ\nプレイヤーID：0084492962\n福島県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "Pluto",
+          "player_id": "0104230729",
+          "prefecture": "茨城県",
+          "player_url": null,
+          "deck_code": "ngnnQL-tQAIkA-QL9nLH",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/ngnnQL-tQAIkA-QL9nLH",
+          "raw_text": "9 位 15pt\nPluto\nプレイヤーID：0104230729\n茨城県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T22:16:01+09:00",
-      "collected_at": "2026-12-17T22:30:24+09:00",
+      "collected_at": "2026-12-18T07:30:27+09:00",
       "venue_name": "カードゲームのシーガル郡山店",
       "venue_prefecture": "福島県",
-      "top16_captured_rows": 7
+      "top16_captured_rows": 8
     },
     {
       "event_id": "1170450",
@@ -1057,7 +1112,7 @@
       "date": "2026-12-15",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170449/result",
-      "placement_count": 14,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -1212,14 +1267,25 @@
           "deck_code": "ccxYY8-8ZDwY9-xxx8GG",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/ccxYY8-8ZDwY9-xxx8GG",
           "raw_text": "9 位 15pt\n喜助\nプレイヤーID：0075636591\n神奈川県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "モコモ",
+          "player_id": "0069768275",
+          "prefecture": "神奈川県",
+          "player_url": "https://players.pokemon-card.com/users/0069768275",
+          "deck_code": "pyEEXS-LZKqRH-MyRM2p",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/pyEEXS-LZKqRH-MyRM2p",
+          "raw_text": "9 位 15pt\nモコモ\nプレイヤーID：0069768275\n神奈川県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-15T22:48:22+09:00",
-      "collected_at": "2026-12-17T22:30:27+09:00",
+      "collected_at": "2026-12-18T07:30:30+09:00",
       "venue_name": "【CARDBOX】青馬堂矢向店",
       "venue_prefecture": "神奈川県",
-      "top16_captured_rows": 6
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170266",
@@ -1396,7 +1462,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-15T22:48:21+09:00",
-      "collected_at": "2026-12-17T22:30:26+09:00",
+      "collected_at": "2026-12-18T07:30:29+09:00",
       "venue_name": "トーナメントセンターバトロコ　柏駅前",
       "venue_prefecture": "千葉県",
       "top16_captured_rows": 7
@@ -1597,7 +1663,7 @@
       "date": "2026-12-14",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170447/result",
-      "placement_count": 13,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -1741,14 +1807,36 @@
           "deck_code": "kkkkV1-edEU0O-ffvVbk",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kkkkV1-edEU0O-ffvVbk",
           "raw_text": "9 位 15pt\nけんたろう\nプレイヤーID：0038589991\n東京都 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "なかし",
+          "player_id": "0031218780",
+          "prefecture": "東京都",
+          "player_url": null,
+          "deck_code": "x8c8D8-tVADkZ-Yx4xGx",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/x8c8D8-tVADkZ-Yx4xGx",
+          "raw_text": "9 位 15pt\nなかし\nプレイヤーID：0031218780\n東京都 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "そらじろう",
+          "player_id": "0046058834",
+          "prefecture": "東京都",
+          "player_url": null,
+          "deck_code": "x8DxJ8-EEj0Mj-8J4GcG",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/x8DxJ8-EEj0Mj-8J4GcG",
+          "raw_text": "9 位 15pt\nそらじろう\nプレイヤーID：0046058834\n東京都 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-15T22:48:24+09:00",
-      "collected_at": "2026-12-17T22:30:28+09:00",
+      "collected_at": "2026-12-18T07:30:31+09:00",
       "venue_name": "秋葉原チェルモ",
       "venue_prefecture": "東京都",
-      "top16_captured_rows": 5
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170815",
@@ -5560,7 +5648,7 @@
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170432/result",
-      "placement_count": 8,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -5649,21 +5737,98 @@
           "deck_code": "kkbVVV-iTWoK6-VbkkFV",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kkbVVV-iTWoK6-VbkkFV",
           "raw_text": "5 位 25pt\nコテツ\nプレイヤーID：0055581970\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ゆうと！",
+          "player_id": "0036490181",
+          "prefecture": "大阪府",
+          "player_url": null,
+          "deck_code": "kVFVdb-Dhk2Az-bV5kfF",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kVFVdb-Dhk2Az-bV5kfF",
+          "raw_text": "9 位 15pt\nゆうと！\nプレイヤーID：0036490181\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "るぃーと",
+          "player_id": "0051657408",
+          "prefecture": "大阪府",
+          "player_url": null,
+          "deck_code": "RpRpMM-dCazZw-ypyUMX",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/RpRpMM-dCazZw-ypyUMX",
+          "raw_text": "9 位 15pt\nるぃーと\nプレイヤーID：0051657408\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ちぃ",
+          "player_id": "0060540285",
+          "prefecture": "大阪府",
+          "player_url": "https://players.pokemon-card.com/users/0060540285",
+          "deck_code": "dkVkVV-Bw2g6x-bfVkdk",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/dkVkVV-Bw2g6x-bfVkdk",
+          "raw_text": "9 位 15pt\nちぃ\nプレイヤーID：0060540285\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "どな",
+          "player_id": "0006459059",
+          "prefecture": "大阪府",
+          "player_url": null,
+          "deck_code": "VkkVbV-clcG6y-5kffFk",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/VkkVbV-clcG6y-5kffFk",
+          "raw_text": "9 位 15pt\nどな\nプレイヤーID：0006459059\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "よつば",
+          "player_id": "0042565417",
+          "prefecture": "大阪府",
+          "player_url": "https://players.pokemon-card.com/users/0042565417",
+          "deck_code": "VkFVVb-Vk9ZxF-bk55kV",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/VkFVVb-Vk9ZxF-bk55kV",
+          "raw_text": "9 位 15pt\nよつば\nプレイヤーID：0042565417\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "レックス",
+          "player_id": "0037833127",
+          "prefecture": "大阪府",
+          "player_url": null,
+          "deck_code": "ppRXXy-cHFME2-3MyyMS",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/ppRXXy-cHFME2-3MyyMS",
+          "raw_text": "9 位 15pt\nレックス\nプレイヤーID：0037833127\n大阪府 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "リュウ",
+          "player_id": "0058747393",
+          "prefecture": "大阪府",
+          "player_url": null,
+          "deck_code": "x8aD88-809z9W-xx8GKx",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/x8aD88-809z9W-xx8GKx",
+          "raw_text": "9 位 15pt\nリュウ\nプレイヤーID：0058747393\n大阪府 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:59+09:00",
-      "collected_at": "2026-12-16T07:30:59+09:00",
+      "collected_at": "2026-12-18T07:31:03+09:00",
       "venue_name": "トイコンプ　住道店",
       "venue_prefecture": "大阪府",
-      "top16_captured_rows": 0
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170431",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170431/result",
-      "placement_count": 10,
+      "placement_count": 14,
       "placements": [
         {
           "rank": 1,
@@ -5774,14 +5939,58 @@
           "deck_code": "Gx8888-x72jaW-8Gxx8K",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/Gx8888-x72jaW-8Gxx8K",
           "raw_text": "9 位 15pt\nさるぼぼ\nプレイヤーID：0097672236\n愛知県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ゆっぽん",
+          "player_id": "0095330044",
+          "prefecture": "愛知県",
+          "player_url": "https://players.pokemon-card.com/users/0095330044",
+          "deck_code": "Qn9NnL-YknQVf-ngnngL",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/Qn9NnL-YknQVf-ngnngL",
+          "raw_text": "9 位 15pt\nゆっぽん\nプレイヤーID：0095330044\n愛知県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ぴら",
+          "player_id": "0065376658",
+          "prefecture": "愛知県",
+          "player_url": null,
+          "deck_code": "kFFkkk-oFmVBY-VV1kbk",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kFFkkk-oFmVBY-VV1kbk",
+          "raw_text": "9 位 15pt\nぴら\nプレイヤーID：0065376658\n愛知県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "キヨ",
+          "player_id": "0011698140",
+          "prefecture": "愛知県",
+          "player_url": null,
+          "deck_code": "YaxG88-OYZVEq-8x8xDc",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/YaxG88-OYZVEq-8x8xDc",
+          "raw_text": "9 位 15pt\nキヨ\nプレイヤーID：0011698140\n愛知県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "RiN",
+          "player_id": "0019409643",
+          "prefecture": "愛知県",
+          "player_url": null,
+          "deck_code": "kVvbkV-LgvCeq-Vkfkk1",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kVvbkV-LgvCeq-Vkfkk1",
+          "raw_text": "9 位 15pt\nRiN\nプレイヤーID：0019409643\n愛知県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:58+09:00",
-      "collected_at": "2026-12-16T07:30:58+09:00",
+      "collected_at": "2026-12-18T07:31:02+09:00",
       "venue_name": "【CARDBOX】本の王国すまいるキング　安城店",
       "venue_prefecture": "愛知県",
-      "top16_captured_rows": 2
+      "top16_captured_rows": 6
     },
     {
       "event_id": "1170430",
@@ -5958,7 +6167,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:57+09:00",
-      "collected_at": "2026-12-17T22:31:00+09:00",
+      "collected_at": "2026-12-18T07:31:01+09:00",
       "venue_name": "三洋堂書店 星川店",
       "venue_prefecture": "三重県",
       "top16_captured_rows": 7
@@ -6127,7 +6336,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:56+09:00",
-      "collected_at": "2026-12-17T22:30:59+09:00",
+      "collected_at": "2026-12-18T07:31:00+09:00",
       "venue_name": "Japan TCG Center吉祥寺駅北口店",
       "venue_prefecture": "東京都",
       "top16_captured_rows": 6
@@ -6137,7 +6346,7 @@
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170341/result",
-      "placement_count": 15,
+      "placement_count": 16,
       "placements": [
         {
           "rank": 1,
@@ -6303,21 +6512,32 @@
           "deck_code": "kVkkbd-ZXT0tH-V5Vkkk",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kVkkbd-ZXT0tH-V5Vkkk",
           "raw_text": "9 位 15pt\nZER0\nプレイヤーID：0057495864\n東京都 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "状態イイネ",
+          "player_id": "0061812345",
+          "prefecture": "東京都",
+          "player_url": null,
+          "deck_code": "xJGD4x-6T2dAl-cc88x4",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/xJGD4x-6T2dAl-cc88x4",
+          "raw_text": "9 位 15pt\n状態イイネ\nプレイヤーID：0061812345\n東京都 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:46+09:00",
-      "collected_at": "2026-12-17T22:30:58+09:00",
+      "collected_at": "2026-12-18T07:30:59+09:00",
       "venue_name": "カードショップリドル京急蒲田店",
       "venue_prefecture": "東京都",
-      "top16_captured_rows": 7
+      "top16_captured_rows": 8
     },
     {
       "event_id": "1170340",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170340/result",
-      "placement_count": 13,
+      "placement_count": 14,
       "placements": [
         {
           "rank": 1,
@@ -6461,21 +6681,32 @@
           "deck_code": "ngLNnN-kbwbun-LLHgQ9",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/ngLNnN-kbwbun-LLHgQ9",
           "raw_text": "9 位 15pt\nなおまお\nプレイヤーID：0037563127\n東京都 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "だいち",
+          "player_id": "0222631275",
+          "prefecture": "東京都",
+          "player_url": "https://players.pokemon-card.com/users/0222631275",
+          "deck_code": "pXyRX3-zPQ7g2-MyXMyp",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/pXyRX3-zPQ7g2-MyXMyp",
+          "raw_text": "9 位 15pt\nだいち\nプレイヤーID：0222631275\n東京都 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:46+09:00",
-      "collected_at": "2026-12-17T22:30:57+09:00",
+      "collected_at": "2026-12-18T07:30:58+09:00",
       "venue_name": "BOOKOFF SUPER BAZAAR 西友大森店",
       "venue_prefecture": "東京都",
-      "top16_captured_rows": 5
+      "top16_captured_rows": 6
     },
     {
       "event_id": "1170265",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170265/result",
-      "placement_count": 14,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -6630,21 +6861,32 @@
           "deck_code": "bVkkVf-7O59QZ-15dkkV",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/bVkkVf-7O59QZ-15dkkV",
           "raw_text": "9 位 15pt\nせっつー\nプレイヤーID：0057681737\n千葉県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "モブおじ・フォン・シュウィーツ",
+          "player_id": "0045672756",
+          "prefecture": "千葉県",
+          "player_url": "https://players.pokemon-card.com/users/0045672756",
+          "deck_code": "xKK8cx-JW8q5z-88DGxc",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/xKK8cx-JW8q5z-88DGxc",
+          "raw_text": "9 位 15pt\nモブおじ・フォン・シュウィーツ\nプレイヤーID：0045672756\n千葉県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:45+09:00",
-      "collected_at": "2026-12-17T22:30:56+09:00",
+      "collected_at": "2026-12-18T07:30:57+09:00",
       "venue_name": "トーナメントセンターバトロコ　新津田沼駅前",
       "venue_prefecture": "千葉県",
-      "top16_captured_rows": 6
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170264",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170264/result",
-      "placement_count": 14,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -6799,14 +7041,25 @@
           "deck_code": "kdkwkk-1XKFYO-VkfbfV",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kdkwkk-1XKFYO-VkfbfV",
           "raw_text": "9 位 15pt\nrubyHoenn\nプレイヤーID：0037763062\n埼玉県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "いわちゃん",
+          "player_id": "0035405883",
+          "prefecture": "埼玉県",
+          "player_url": "https://players.pokemon-card.com/users/0035405883",
+          "deck_code": "nn9nLn-bz8Syd-gQHNPL",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nn9nLn-bz8Syd-gQHNPL",
+          "raw_text": "9 位 15pt\nいわちゃん\nプレイヤーID：0035405883\n埼玉県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:44+09:00",
-      "collected_at": "2026-12-17T22:30:55+09:00",
+      "collected_at": "2026-12-18T07:30:56+09:00",
       "venue_name": "トーナメントセンターバトロコ　川越駅前",
       "venue_prefecture": "埼玉県",
-      "top16_captured_rows": 6
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170263",
@@ -6983,7 +7236,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:43+09:00",
-      "collected_at": "2026-12-17T22:30:54+09:00",
+      "collected_at": "2026-12-18T07:30:47+09:00",
       "venue_name": "カードショップ裁龍",
       "venue_prefecture": "茨城県",
       "top16_captured_rows": 7
@@ -7163,7 +7416,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:42+09:00",
-      "collected_at": "2026-12-17T22:30:53+09:00",
+      "collected_at": "2026-12-18T07:30:46+09:00",
       "venue_name": "バトロコミニ前橋文京店",
       "venue_prefecture": "群馬県",
       "top16_captured_rows": 7
@@ -7173,7 +7426,7 @@
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170261/result",
-      "placement_count": 13,
+      "placement_count": 16,
       "placements": [
         {
           "rank": 1,
@@ -7317,14 +7570,47 @@
           "deck_code": "LQgggn-mdrmm9-Qi9NnL",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/LQgggn-mdrmm9-Qi9NnL",
           "raw_text": "9 位 15pt\nアサルトぴーまん\nプレイヤーID：0003360147\n茨城県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "やきめし",
+          "player_id": "0085848429",
+          "prefecture": "茨城県",
+          "player_url": null,
+          "deck_code": "x8c8aJ-wUlgfl-GD84xa",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/x8c8aJ-wUlgfl-GD84xa",
+          "raw_text": "9 位 15pt\nやきめし\nプレイヤーID：0085848429\n茨城県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "クロキ",
+          "player_id": "0085031625",
+          "prefecture": "茨城県",
+          "player_url": null,
+          "deck_code": "pMpyy2-JFI2ml-pRyyR3",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/pMpyy2-JFI2ml-pRyyR3",
+          "raw_text": "9 位 15pt\nクロキ\nプレイヤーID：0085031625\n茨城県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "すな",
+          "player_id": "0100382891",
+          "prefecture": "栃木県",
+          "player_url": null,
+          "deck_code": "pM2p3X-weNwh5-RM2yyy",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/pM2p3X-weNwh5-RM2yyy",
+          "raw_text": "9 位 15pt\nすな\nプレイヤーID：0100382891\n栃木県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:41+09:00",
-      "collected_at": "2026-12-17T22:30:44+09:00",
+      "collected_at": "2026-12-18T07:30:45+09:00",
       "venue_name": "トーナメントセンターバトロコ　水戸駅前",
       "venue_prefecture": "茨城県",
-      "top16_captured_rows": 5
+      "top16_captured_rows": 8
     },
     {
       "event_id": "1170260",
@@ -7681,7 +7967,7 @@
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:31+09:00",
-      "collected_at": "2026-12-17T22:30:42+09:00",
+      "collected_at": "2026-12-18T07:30:44+09:00",
       "venue_name": "BOOKOFF SUPER BAZZAR ららぽーとTOKYO-BAY North Gate店",
       "venue_prefecture": "千葉県",
       "top16_captured_rows": 6
@@ -7691,7 +7977,7 @@
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170191/result",
-      "placement_count": 14,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -7846,21 +8132,32 @@
           "deck_code": "nLnL9Q-dVRtGU-Ng6Lnn",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nLnL9Q-dVRtGU-Ng6Lnn",
           "raw_text": "9 位 15pt\nyama\nプレイヤーID：0201210859\n秋田県 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "くま",
+          "player_id": "0024688918",
+          "prefecture": "山形県",
+          "player_url": "https://players.pokemon-card.com/users/0024688918",
+          "deck_code": "x8xJ8x-Bbqn7t-888xDG",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/x8xJ8x-Bbqn7t-888xDG",
+          "raw_text": "9 位 15pt\nくま\nプレイヤーID：0024688918\n山形県 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:29+09:00",
-      "collected_at": "2026-12-17T22:30:41+09:00",
+      "collected_at": "2026-12-18T07:30:43+09:00",
       "venue_name": "宝島　酒田店",
       "venue_prefecture": "山形県",
-      "top16_captured_rows": 6
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170190",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170190/result",
-      "placement_count": 14,
+      "placement_count": 15,
       "placements": [
         {
           "rank": 1,
@@ -8015,21 +8312,32 @@
           "deck_code": "c8x8cx-o3fROP-Gc8xDc",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/c8x8cx-o3fROP-Gc8xDc",
           "raw_text": "9 位 15pt\nダニエル\nプレイヤーID：0008313634\n北海道 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "幹事",
+          "player_id": "0071106588",
+          "prefecture": "北海道",
+          "player_url": null,
+          "deck_code": "niHLn9-oLADQI-NgLnLN",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/niHLn9-oLADQI-NgLnLN",
+          "raw_text": "9 位 15pt\n幹事\nプレイヤーID：0071106588\n北海道 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-16T07:30:28+09:00",
-      "collected_at": "2026-12-17T22:30:40+09:00",
+      "collected_at": "2026-12-18T07:30:42+09:00",
       "venue_name": "TSUTAYA　函館白鳥店",
       "venue_prefecture": "北海道",
-      "top16_captured_rows": 6
+      "top16_captured_rows": 7
     },
     {
       "event_id": "1170189",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170189/result",
-      "placement_count": 13,
+      "placement_count": 16,
       "placements": [
         {
           "rank": 1,
@@ -8173,21 +8481,54 @@
           "deck_code": "kkfkFb-iSdd8Y-fkVbkV",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/kkfkFb-iSdd8Y-fkVbkV",
           "raw_text": "9 位 15pt\nくのお\nプレイヤーID：0077252766\n北海道 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ナナ",
+          "player_id": "0028127954",
+          "prefecture": "北海道",
+          "player_url": null,
+          "deck_code": "nnnLNn-PxjWXZ-nN9Ln6",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nnnLNn-PxjWXZ-nN9Ln6",
+          "raw_text": "9 位 15pt\nナナ\nプレイヤーID：0028127954\n北海道 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ハヤト",
+          "player_id": "0036787067",
+          "prefecture": "北海道",
+          "player_url": null,
+          "deck_code": "vvfVkf-4r6K9P-VkVkfb",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/vvfVkf-4r6K9P-VkVkfb",
+          "raw_text": "9 位 15pt\nハヤト\nプレイヤーID：0036787067\n北海道 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "ゆう",
+          "player_id": "0074194791",
+          "prefecture": "北海道",
+          "player_url": null,
+          "deck_code": "pEMpMy-yqMgIN-yyXMyR",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/pEMpMy-yqMgIN-yyXMyR",
+          "raw_text": "9 位 15pt\nゆう\nプレイヤーID：0074194791\n北海道 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-15T22:48:44+09:00",
-      "collected_at": "2026-12-17T22:30:39+09:00",
+      "collected_at": "2026-12-18T07:30:41+09:00",
       "venue_name": "トーナメントセンターバトロコ　札幌狸小路",
       "venue_prefecture": "北海道",
-      "top16_captured_rows": 5
+      "top16_captured_rows": 8
     },
     {
       "event_id": "1170188",
       "date": "2026-12-13",
       "category": "オープン",
       "result_url": "https://players.pokemon-card.com/event/detail/1170188/result",
-      "placement_count": 13,
+      "placement_count": 14,
       "placements": [
         {
           "rank": 1,
@@ -8331,14 +8672,25 @@
           "deck_code": "VkkVFk-KJH83y-FFbvkk",
           "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/VkkVFk-KJH83y-FFbvkk",
           "raw_text": "9 位 15pt\nユウキ\nプレイヤーID：0071333759\n北海道 デッキ\nをみる"
+        },
+        {
+          "rank": 9,
+          "points": 15,
+          "player_name": "たまも",
+          "player_id": "0019109189",
+          "prefecture": "北海道",
+          "player_url": null,
+          "deck_code": "nnLNLL-2MaJya-nQgH9n",
+          "deck_url": "https://www.pokemon-card.com/deck/confirm.html/deckID/nnLNLL-2MaJya-nQgH9n",
+          "raw_text": "9 位 15pt\nたまも\nプレイヤーID：0019109189\n北海道 デッキ\nをみる"
         }
       ],
       "top16_observed_rows": 8,
       "top16_checked_at": "2026-12-15T22:48:43+09:00",
-      "collected_at": "2026-12-17T22:30:38+09:00",
+      "collected_at": "2026-12-18T07:30:40+09:00",
       "venue_name": "フルコンプPLAYERS CENTER札幌駅前店",
       "venue_prefecture": "北海道",
-      "top16_captured_rows": 5
+      "top16_captured_rows": 6
     },
     {
       "event_id": "1170187",
