@@ -6,6 +6,13 @@ on:
     - cron: "0 1 * * 2"
   workflow_dispatch:
     inputs:
+      calendar:
+        description: "Analysis calendar (default S2)"
+        type: choice
+        options:
+          - 2027-s2-mon-sun-v1
+          - 2027-s1-mon-sun-v1
+        default: 2027-s2-mon-sun-v1
       week:
         description: "Closed week (W04 etc); blank selects latest closed JST week"
         required: false
@@ -32,12 +39,13 @@ jobs:
       - name: Generate pinned weekly results
         id: report
         env:
+          REQUESTED_CALENDAR: ${{ inputs.calendar }}
           REQUESTED_WEEK: ${{ inputs.week }}
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p .tmp
-          args=()
+          args=(--calendar "${REQUESTED_CALENDAR:-2027-s2-mon-sun-v1}" --publish-current)
           if [[ -n "$REQUESTED_WEEK" ]]; then args+=(--week "$REQUESTED_WEEK"); fi
           if ! python -m analysis.weekly_delivery "${args[@]}" > .tmp/weekly-path.txt 2> .tmp/weekly-error.txt; then
             echo '### Weekly delivery FAIL' >> "$GITHUB_STEP_SUMMARY"
