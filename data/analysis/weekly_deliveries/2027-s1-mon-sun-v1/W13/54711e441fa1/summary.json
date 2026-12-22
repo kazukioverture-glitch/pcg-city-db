@@ -1,0 +1,283 @@
+{
+  "calendar_id": "2027-s1-mon-sun-v1",
+  "week_id": "W13",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
+  "delivery_status": "PUBLISHED_WITH_LIMITATIONS",
+  "stage": "INTERIM",
+  "audit_status": "WARN",
+  "input_commit": "344cfa72ccec9134887cabe272628144e0ea9086",
+  "input_sha256": {
+    "data/city_db.json": "a681c0f6216a685c42ff8e33e415d2f30823d3b34b2b985a5bb1dffa07660fc0",
+    "data/city_decks.json": "b0384ffa05131cffc858e039da2cfbe230f3d3a5fc39dd7bd021079172ee166a",
+    "data/index.json": "b66a79e1e4043f0474e2d2d739089e7c280daeb3192bc4d007d68737acecb172",
+    "data/analysis/event_ledger.json": "0df52a5558ee855ff574b274b1bb5ea529c5c54928fff9bfb4442cbdef161a81",
+    "data/analysis/deck_classifications.json": "ee8af1d72d8da9299605d57b7f0881a3bd327689e5c20b91d1b0fe9ec858f787"
+  },
+  "source_updated_at": "2026-12-22T07:31:36+09:00",
+  "source_age_hours": 8.7004310575,
+  "source_stale_24h": false,
+  "source_updated_after_week_end": true,
+  "full_week_coverage_verified": false,
+  "mdm_external_axes": "not_assessed",
+  "coverage": {
+    "result_events": 81,
+    "captured_top8_rows": 648,
+    "known_top8_deck_lists": 647
+  },
+  "missingness": {
+    "national_missingness_upper_bound": null,
+    "schedule_completeness_verified": false,
+    "interpretation": "Recorded events only; assume at most 8 Top8 slots per event. Not a confidence interval, missing-at-random assumption or national bound. Short results may be legitimate. Unlisted events remain unbounded.",
+    "uncertain_category_or_missing_event_ids": [],
+    "short_top8_potential_slots_by_event": {},
+    "conditional_potential_missing_top8_slots": 0,
+    "observed_top8_rows": 648,
+    "unclassified_observed_top8_rows": 17,
+    "conditional_uncertain_share_width_pp": 2.623456790123457,
+    "archetype_sensitivity": [
+      {
+        "parent_archetype": "ドラパルトex",
+        "observed_count": 171,
+        "conditional_share_min": 0.2638888888888889,
+        "conditional_share_max": 0.29012345679012347
+      },
+      {
+        "parent_archetype": "メタング／ゲノセクトex",
+        "observed_count": 63,
+        "conditional_share_min": 0.09722222222222222,
+        "conditional_share_max": 0.12345679012345678
+      },
+      {
+        "parent_archetype": "メガルカリオex",
+        "observed_count": 42,
+        "conditional_share_min": 0.06481481481481481,
+        "conditional_share_max": 0.09104938271604938
+      },
+      {
+        "parent_archetype": "シロナのガブリアスex",
+        "observed_count": 40,
+        "conditional_share_min": 0.06172839506172839,
+        "conditional_share_max": 0.08796296296296297
+      },
+      {
+        "parent_archetype": "タケルライコex",
+        "observed_count": 40,
+        "conditional_share_min": 0.06172839506172839,
+        "conditional_share_max": 0.08796296296296297
+      },
+      {
+        "parent_archetype": "ヤドキング",
+        "observed_count": 36,
+        "conditional_share_min": 0.05555555555555555,
+        "conditional_share_max": 0.08179012345679013
+      },
+      {
+        "parent_archetype": "オーガポン みどりのめんex／メガニウム",
+        "observed_count": 27,
+        "conditional_share_min": 0.041666666666666664,
+        "conditional_share_max": 0.06790123456790123
+      },
+      {
+        "parent_archetype": "メガレックウザex",
+        "observed_count": 27,
+        "conditional_share_min": 0.041666666666666664,
+        "conditional_share_max": 0.06790123456790123
+      },
+      {
+        "parent_archetype": "フーディン",
+        "observed_count": 25,
+        "conditional_share_min": 0.038580246913580245,
+        "conditional_share_max": 0.06481481481481481
+      },
+      {
+        "parent_archetype": "おまつりおんど",
+        "observed_count": 24,
+        "conditional_share_min": 0.037037037037037035,
+        "conditional_share_max": 0.06327160493827161
+      },
+      {
+        "parent_archetype": "Nのゾロアークex",
+        "observed_count": 23,
+        "conditional_share_min": 0.035493827160493825,
+        "conditional_share_max": 0.06172839506172839
+      },
+      {
+        "parent_archetype": "メガガルーラex",
+        "observed_count": 14,
+        "conditional_share_min": 0.021604938271604937,
+        "conditional_share_max": 0.047839506172839504
+      },
+      {
+        "parent_archetype": "メガガルーラ・オーガポンバレット",
+        "observed_count": 14,
+        "conditional_share_min": 0.021604938271604937,
+        "conditional_share_max": 0.047839506172839504
+      },
+      {
+        "parent_archetype": "ゲッコウガex",
+        "observed_count": 9,
+        "conditional_share_min": 0.013888888888888888,
+        "conditional_share_max": 0.040123456790123455
+      },
+      {
+        "parent_archetype": "ジュペッタ／ダダリン",
+        "observed_count": 9,
+        "conditional_share_min": 0.013888888888888888,
+        "conditional_share_max": 0.040123456790123455
+      },
+      {
+        "parent_archetype": "ソウブレイズex",
+        "observed_count": 8,
+        "conditional_share_min": 0.012345679012345678,
+        "conditional_share_max": 0.038580246913580245
+      },
+      {
+        "parent_archetype": "ブリジュラスex",
+        "observed_count": 6,
+        "conditional_share_min": 0.009259259259259259,
+        "conditional_share_max": 0.035493827160493825
+      },
+      {
+        "parent_archetype": "メガミミロップex",
+        "observed_count": 6,
+        "conditional_share_min": 0.009259259259259259,
+        "conditional_share_max": 0.035493827160493825
+      },
+      {
+        "parent_archetype": "ロケット団のドンカラス",
+        "observed_count": 6,
+        "conditional_share_min": 0.009259259259259259,
+        "conditional_share_max": 0.035493827160493825
+      },
+      {
+        "parent_archetype": "ヒビキのバクフーン",
+        "observed_count": 5,
+        "conditional_share_min": 0.007716049382716049,
+        "conditional_share_max": 0.033950617283950615
+      },
+      {
+        "parent_archetype": "メガサメハダーex",
+        "observed_count": 5,
+        "conditional_share_min": 0.007716049382716049,
+        "conditional_share_max": 0.033950617283950615
+      },
+      {
+        "parent_archetype": "イイネイヌ／ガメノデス",
+        "observed_count": 3,
+        "conditional_share_min": 0.004629629629629629,
+        "conditional_share_max": 0.030864197530864196
+      },
+      {
+        "parent_archetype": "ゲッコウガex／メガユキメノコex",
+        "observed_count": 3,
+        "conditional_share_min": 0.004629629629629629,
+        "conditional_share_max": 0.030864197530864196
+      },
+      {
+        "parent_archetype": "ブースターex",
+        "observed_count": 3,
+        "conditional_share_min": 0.004629629629629629,
+        "conditional_share_max": 0.030864197530864196
+      },
+      {
+        "parent_archetype": "ストリンダー",
+        "observed_count": 2,
+        "conditional_share_min": 0.0030864197530864196,
+        "conditional_share_max": 0.029320987654320986
+      },
+      {
+        "parent_archetype": "スピアーex",
+        "observed_count": 2,
+        "conditional_share_min": 0.0030864197530864196,
+        "conditional_share_max": 0.029320987654320986
+      },
+      {
+        "parent_archetype": "マリィのオーロンゲex",
+        "observed_count": 2,
+        "conditional_share_min": 0.0030864197530864196,
+        "conditional_share_max": 0.029320987654320986
+      },
+      {
+        "parent_archetype": "メガゲッコウガex",
+        "observed_count": 2,
+        "conditional_share_min": 0.0030864197530864196,
+        "conditional_share_max": 0.029320987654320986
+      },
+      {
+        "parent_archetype": "メガスターミーex／メガユキメノコex",
+        "observed_count": 2,
+        "conditional_share_min": 0.0030864197530864196,
+        "conditional_share_max": 0.029320987654320986
+      },
+      {
+        "parent_archetype": "メガフシギバナex",
+        "observed_count": 2,
+        "conditional_share_min": 0.0030864197530864196,
+        "conditional_share_max": 0.029320987654320986
+      },
+      {
+        "parent_archetype": "イワパレス",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "オリーヴァex",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "カミツオロチex",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "ダイゴのメタグロスex",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "ドラパルトex／ドデカバシ",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "ミュウバレット",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "メガシャンデラex",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "メガユキメノコex",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "リーリエのピッピex",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      },
+      {
+        "parent_archetype": "ロケット団のワナイダー",
+        "observed_count": 1,
+        "conditional_share_min": 0.0015432098765432098,
+        "conditional_share_max": 0.027777777777777776
+      }
+    ]
+  },
+  "analyzer_revision": "f8f7a0aa2c95e5599a70f0077a545b1e2d6ff54d",
+  "generation_id": "54711e441fa1"
+}
